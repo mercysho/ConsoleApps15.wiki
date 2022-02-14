@@ -72,7 +72,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 2.0 | 10560 | 10560 |n/a |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | 2.0 | |
 | 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
 | 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
 | 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
@@ -81,9 +81,9 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| Error Message & repeat | n/a |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat | Error Message & repeat | n/a |
+| 03 | Invalid unit choice | choice = 55 | Error Message & repeat | Error Message & repeat | n/a |
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*

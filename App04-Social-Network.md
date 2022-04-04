@@ -37,8 +37,9 @@ The user can:-
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a graphical user interface
+2. Add method for the system to see the picture, not just the image name
+3. Help user to find the post ID
+4. The system only allows one message and one image to be viewed at a time
+5. The system also doesn't allow user to comment under the picture
+
